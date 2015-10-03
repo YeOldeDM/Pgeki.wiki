@@ -1,6 +1,6 @@
 **====back to [[Game Design Doc]]====**
 
-### [[Overall Goals]]
+### [[Art Goals]]
 
 ### [[2D art & Animation]]
 
