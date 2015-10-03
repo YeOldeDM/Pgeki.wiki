@@ -1,7 +1,7 @@
 **====back to [[Game Design Doc]]====**
 
-### Level Diagram
+### [[Level Diagram]]
 
-### Asset Revelation Schedule
+### [[Asset Revelation Schedule]]
 
-### Level Design Seeds
+### [[Level Design Seeds]]
