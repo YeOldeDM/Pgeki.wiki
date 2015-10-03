@@ -8,7 +8,7 @@ So I give it three months.
 * Get all important functional systems working enough
 * Sort out best ways to approach each system
 * 'private testing'
-* Finish GDD (enough)
+* Finish GDD enough
 
 ### Month 2 - Beta
 * Structure larger game (detail level design, add aesthetics)
