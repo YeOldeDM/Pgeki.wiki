@@ -6,5 +6,3 @@
 
 ### Target Market
 
-
-**====back to [[Game Design Doc]]====**
