@@ -1,5 +1,5 @@
 **====back to [[Game Design Doc]]====**
 
-### Flowchart
+### [[Flowchart]]
 
-### GUI Objects
+### [[GUI Objects]]
