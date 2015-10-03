@@ -1,7 +1,5 @@
 **====back to [[Game Design Doc]]====**
 
-### [[Technical Specifications]]
-
 ### [[Game Mechanics]]
 
 ### [[Game Engine]]
