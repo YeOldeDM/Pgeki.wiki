@@ -1,3 +1,5 @@
+**====back to [[Game Design Doc]]====**
+
 ### Game Mechanics
 
 ### Core Game Play
