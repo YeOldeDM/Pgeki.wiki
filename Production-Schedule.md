@@ -1,9 +1,9 @@
 **====back to [[Game Design Doc]]====**
 
-### Scope
+### [[Scope]]
 
-### Scheduling
+### [[Scheduling]]
 
-### Dependencies
+### [[Dependencies]]
 
-### Cost Estimate
+### [[Cost Estimate]]
