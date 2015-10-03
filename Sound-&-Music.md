@@ -1,5 +1,7 @@
 **====back to [[Game Design Doc]]====**
 
-### Overall Goals
+### [[Overall Goals]]
 
-### Sound FX
+### [[Sound FX]]
+
+### [[Music]]
