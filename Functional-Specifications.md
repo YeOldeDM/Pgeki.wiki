@@ -1,5 +1,7 @@
 **====back to [[Game Design Doc]]====**
 
+This section covers the mechanics in an abstract way. See [[Technical-Specifications]] for technical coverage of mechanics.
+
 ### [[Game Mechanics]]
 
 ### [[Core Game Play]]
