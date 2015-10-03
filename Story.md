@@ -1,13 +1,13 @@
 **====back to [[Game Design Doc]]====**
 
-### Player Characters
+### [[Player Characters]]
 
-### Secondary Characters
+### [[Secondary Characters]]
 
-### Enemy Characters
+### [[Enemy Characters]]
 
-### Story Theme
+### [[Story Theme]]
 
-### Visual Theme
+### [[Visual Theme]]
 
-### Story Outline
+### [[Story Outline]]
