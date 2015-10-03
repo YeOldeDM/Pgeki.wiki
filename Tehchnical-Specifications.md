@@ -1,19 +1,19 @@
 **====back to [[Game Design Doc]]====**
 
-### Technical Specifications
+### [[Technical Specifications]]
 
-### Game Mechanics
+### [[Game Mechanics]]
 
-### Game Engine
+### [[Game Engine]]
 
-### Platform & OS
+### [[Platform & OS]]
 
-### External Code
+### [[External Code]]
 
-### Code Objects
+### [[Code Objects]]
 
-### Game Object Data
+### [[Game Object Data]]
 
-### Data Flow
+### [[Data Flow]]
 
-### Artificial Intelligence
+### [[Artificial Intelligence]]
