@@ -16,6 +16,6 @@ _**(WARNING: It should go without saying, but the following will contain Major E
 
 ## [[Level Requirements]]
 
-## [[Tehchnical Specifications]]
+## [[Technical Specifications]]
 
 ## [[Production Schedule]]
