@@ -1,10 +1,14 @@
+back to [[Production-Schedule]]
+
+
 To best estimates, the project should take around two months to complete if work is steady.
 So I give it three months.
 
 ### Month 1 - Alpha
-* Get all important functional systems working (if not well)
+* Get all important functional systems working enough
 * Sort out best ways to approach each system
 * 'private testing'
+* Finish GDD (enough)
 
 ### Month 2 - Beta
 * Structure larger game (detail level design, add aesthetics)
