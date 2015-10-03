@@ -1,8 +1,8 @@
 **====back to [[Game Design Doc]]====**
 
-### Design Goals
+### [[Design Goals]]
 
-### Influences & Sources
+### [[Influences & Sources]]
 
-### Target Market
+### [[Target Market]]
 
