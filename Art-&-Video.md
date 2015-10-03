@@ -1,21 +1,21 @@
 **====back to [[Game Design Doc]]====**
 
-### Overall Goals
+### [[Overall Goals]]
 
-### 2D art & Animation
+### [[2D art & Animation]]
 
-### GUI
+### [[GUI]]
 
-### Marketing and Packaging Art
+### [[Marketing and Packaging Art]]
 
-### Terrain
+### [[Terrain]]
 
-### Game Play Elements
+### [[Game Play Elements]]
 
-### Special Effects
+### [[Special Effects]]
 
-### 3D Art & Animation
+### 3D Art & Animation (N/A)
 
-### Cinematic
+### [[Cinematic]]
 
-### Assets Pipeline
+### [[Assets Pipeline]]
