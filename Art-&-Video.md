@@ -1,7 +1,8 @@
+**====back to [[Game Design Doc]]====**
+
 ### Overall Goals
 
 ### 2D art & Animation
-**====back to [[Game Design Doc]]====**
 
 ### GUI
 
