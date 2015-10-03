@@ -1,23 +1,24 @@
 _**(WARNING: It should go without saying, but the following will contain Major Epic Spoilers for all who read onward.)**_
 
-Table of Contents:
-[[Game Description]]
+# Table of Contents:
 
-[[Functional Specifications]]
+## [[Game Description]]
 
-[[User Interface]]
+## [[Functional Specifications]]
 
-[[Art & Video]]
+## [[User Interface]]
 
-[[Sound & Music]]
+## [[Art & Video]]
 
-[[Story]]
+## [[Sound & Music]]
 
-[[Level Requirements]]
+## [[Story]]
 
-[[Tehchnical Specifications]]
+## [[Level Requirements]]
 
-[[Production Schedule]]
+## [[Tehchnical Specifications]]
+
+## [[Production Schedule]]
 
 Game Description
 Design Goals
