@@ -1,17 +1,17 @@
 **====back to [[Game Design Doc]]====**
 
-### Game Mechanics
+### [[Game Mechanics]]
 
-### Core Game Play
+### [[Core Game Play]]
 
-### Game Flow
+### [[Game Flow]]
 
-### Characters/Units
+### [[Characters/Units]]
 
-### Game Play Elements
+### [[Game Play Elements]]
 
-### Game Physics and Statistics
+### [[Game Physics and Statistics]]
 
-### Artificial Intelligence
+### [[Artificial Intelligence]]
 
-### Multiplayer
+### Multiplayer (N/A)
