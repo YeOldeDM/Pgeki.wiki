@@ -1,5 +1,8 @@
 back to [[Code-Objects]]
 
+Physics and logic for the player's primary weapon, his spear.
+Logic for the spear damaging enemies is handled in that enemy's script.
+
 	
 	extends RigidBody2D
 	
