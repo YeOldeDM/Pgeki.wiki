@@ -1,4 +1,4 @@
-### player.gd
+### [[GDSCRIPT-player]]
 
 	
 	extends RigidBody2D
