@@ -1,5 +1,7 @@
 back to [[Code-Objects]]
 
+Physics integration and logic for the all-important Player object.
+
 	extends RigidBody2D
 	
 	#########################################
